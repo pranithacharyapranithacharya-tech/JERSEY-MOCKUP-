@@ -1,0 +1,9 @@
+Put your PSD files in this folder with these exact names
+(they must match js/mockups.config.js):
+
+  hanging_by_rex_creations.psd
+  round_neck_002.psd
+
+Then deploy this whole project folder to any static host with CORS enabled
+(GitHub Pages, Netlify, Vercel, Cloudflare Pages all work with zero config).
+See the main README.md for full details.
